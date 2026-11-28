@@ -15,17 +15,5 @@
   ],
   "start_url": "/nmg/",
   "display": "standalone",
-  "scope": "/nmg/",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
-  "theme_colors": [
-    {
-      "media": "(prefers-color-scheme: light)",
-      "color": "#ffffff"
-    },
-    {
-      "media": "(prefers-color-scheme: dark)",
-      "color": "#000000"
-    }
-  ]
+  "scope": "/nmg/"
 }
