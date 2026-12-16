@@ -43,7 +43,7 @@ export default function MeasureTextBox(props: MeasureTextBoxProps) {
                 <Typography sx={{color: color}}>Oberleitung ausgeschalten und bahngeerdet</Typography>
             )}
             {props.type === "A" && (
-                <Typography sx={{color: color}}>Gleis(2) gesperrt/ Fahrten eingeschränkt zugelassen</Typography>
+                <Typography sx={{color: color}}>Gleis(e) gesperrt/ Fahrten eingeschränkt zugelassen</Typography>
             )}
             {props.type === "B" && (
                 <Typography sx={{color: color}}>Geschwindigkeit max. 5 km/h</Typography>

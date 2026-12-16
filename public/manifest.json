@@ -15,7 +15,5 @@
   ],
   "start_url": "/nmg/",
   "display": "standalone",
-  "scope": "/nmg/",
-  "background_color": "#ffffff",
-  "theme_color": "#000000"
+  "scope": "/nmg/"
 }
